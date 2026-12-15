@@ -15,6 +15,6 @@ pytest-cov>=6.0,<7.0
 
 # Linting
 ruff>=0.9,<1.0
-bandit>=1.9,<2.0
+bandit>=1.9.4,<2.0
 pip-audit>=2.7,<3.0
 detect-secrets>=1.5,<2.0
