@@ -1,0 +1,53 @@
+# Critical Cloud Service Outage Tabletop
+
+| Metadata | Value |
+| --- | --- |
+| Document ID | XYZ-EX-004 |
+| Version | 0.1 |
+| Owner | Business Continuity Manager |
+| Approval authority | CEO |
+| Classification | Internal - Simulated |
+| Status | Draft |
+| Review frequency | Annual and after material incident, exercise, risk, legal, or technology change |
+
+> **Draft simulation notice:** XYZ Technologies Pvt. Ltd. and all incidents, investigations, evidence, exercises, recovery scenarios, and results are fictional. This document is unapproved and is not an audit, legal opinion, certification, or evidence of operating control effectiveness.
+
+
+## Exercise Objectives
+Vendor escalation, SLA, BIA, BCP, alternate service, DR and recovery validation.
+
+## Participants
+CSIRT, Incident Commander, Information Security, IT, SOC, BC/DR, business owner, HR/privacy/legal, Vendor, Communications and Executive as applicable.
+
+## Facilitator Instructions
+Do not execute an actual attack or access. Disclose only the current inject. Record times, decisions, owners, assumptions and required evidence. Correct participants safely when action could violate authorization, safety or reporting needs.
+
+## Initial Scenario
+Fictional cloud provider experiences an extended regional disruption. All people, systems, vendors and data are simulated.
+
+## Progressive Injects
+1. Initial telemetry/report arrives with incomplete scope.
+2. A Critical dependency or customer impact is discovered.
+3. A supplier, legal, or recovery constraint changes the plan.
+4. An executive asks for a public, customer, or authority status without complete facts.
+
+## Decision Points
+- Severity and activation.
+- Containment and evidence.
+- Service and BCP/DR action.
+- Legal, regulatory, vendor, customer and internal communication.
+- Recovery validation and closure.
+
+## Expected Response Actions
+Register; preserve evidence; assess scope and severity; activate roles; contain safely; coordinate recovery; begin independent reporting-clock assessment; maintain timeline; plan CAPA.
+
+## Evaluation Criteria
+Target timing; factual clarity; authority; evidence; data/service impact; dependency awareness; communications; recovery decision; CAPA ownership.
+
+## Lessons Learned Template
+What worked; gaps; root cause hypothesis; risk/control/policy/vendor/BCP update; action owner; target; evidence; effectiveness review.
+
+## Corrective Action Template
+Exercise ID; gap; immediate action; corrective/preventive action; owner; target; evidence; status; closure authority.
+
+No attendance, result, actual decision or evidence is represented.

@@ -1,0 +1,21 @@
+Dashboard_Test_ID,Project_Phase,Dashboard_Module,Test_Requirement,Verification_Method,Expected_Result,Evidence_Reference,Result,Remarks
+DASH-001,Phase 11,Executive Overview,Page accessibility and initial metric render,Streamlit AppTest and live HTTP,Page renders without exception,tests/test_dashboard_app.py,Pass,Actual 2026-12-15 test
+DASH-002,Phase 11,Organization and Governance,Navigation and governance data load,Streamlit AppTest,Organization page renders,dashboard app smoke,Pass,All 17 pages rendered
+DASH-003,Phase 11,Asset Management,Asset metrics charts and explorer,Streamlit AppTest,Page renders from 40 asset rows,dashboard app smoke,Pass,No live source mutation
+DASH-004,Phase 11,Enterprise Risk Management,Heatmaps and calculator,pytest/AppTest,5x5 correct classification and page render,tests/test_dashboard_risk_engine.py,Pass,25 combinations concept validated
+DASH-005,Phase 11,ISO 27001,93 controls and status charts,pytest/AppTest,Correct count and page render,tests/test_dashboard_compliance.py,Pass,93 controls
+DASH-006,Phase 11,NIST CSF,Current/target and function coverage,AppTest,Page renders,Dashboard AppTest,Pass,66 profiles
+DASH-007,Phase 11,Regulatory,Legal status filters and source display,AppTest,Page renders,Dashboard AppTest,Pass,31 obligations
+DASH-008,Phase 11,Security Policies,Draft status and mappings,AppTest,Page renders,Dashboard AppTest,Pass,12 Draft policies
+DASH-009,Phase 11,Internal Audit,Checklist/finding charts and explorers,AppTest,Page renders,Dashboard AppTest,Pass,211 checks
+DASH-010,Phase 11,Corrective Actions,Normalized action view,AppTest,Page renders,Dashboard AppTest,Pass,Multiple source actions
+DASH-011,Phase 11,Vendor Risk,Vendor profile and distributions,AppTest,Page renders,Dashboard AppTest,Pass,24 vendors
+DASH-012,Phase 11,Incident Response,Metrics/timeline/explorer,AppTest,Page renders,Dashboard AppTest,Pass,25 incidents
+DASH-013,Phase 11,Evidence Management,Consolidated evidence and custody,AppTest,Page renders,Dashboard AppTest,Pass,Read-only source
+DASH-014,Phase 11,Business Continuity,BIA/RTO/dependency views,AppTest,Page renders,Dashboard AppTest,Pass,18 processes
+DASH-015,Phase 11,Disaster Recovery,RTO/RPO/backup/test views,AppTest,Page renders,Dashboard AppTest,Pass,20 objectives
+DASH-016,Phase 11,Reporting Center,Format controls and generation,pytest/CLI,PDF XLSX CSV JSON MD generation,tests/test_dashboard_reporting.py,Pass,All formats generated
+DASH-017,Phase 11,Data Quality,Consolidated validation view,AppTest,Page renders with 0 blocking issues,Dashboard AppTest,Pass,57 datasets
+DASH-018,Phase 11,All modules,Missing dataset warning behavior,Unit test/design,Warning without crash,tests/test_dashboard_data_loader.py,Pass,Unavailable files return empty plus warning
+DASH-019,Phase 11,All modules,Responsive layout consistency,Automated AppTest plus live smoke,17 pages render,local Streamlit smoke,Pass,Formal cross-browser visual matrix remains limited
+DASH-020,Phase 11,Executive,Top navigation and refreshed layout,Live browser smoke,Correct visual and HTTP render,local browser snapshot,Pass,Visually inspected at 127.0.0.1:8501

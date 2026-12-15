@@ -1,0 +1,31 @@
+{
+  "generated_as_of": "2026-12-15",
+  "total_audit_checks": 211,
+  "assessed_controls": 0,
+  "unassessed_controls": 211,
+  "conforming_controls": 0,
+  "nonconforming_controls": 0,
+  "assessment_coverage_percentage": 0.0,
+  "total_findings": 18,
+  "open_findings": 18,
+  "findings_by_severity": {
+    "Critical": 5,
+    "High": 9,
+    "Medium": 4
+  },
+  "findings_by_classification": {
+    "Major Nonconformity": 6,
+    "Minor Nonconformity": 8,
+    "Observation": 2,
+    "Opportunity for Improvement": 2
+  },
+  "findings_by_status": {
+    "Open": 18
+  },
+  "overdue_corrective_actions": 0,
+  "finding_closure_rate": 0.0,
+  "total_evidence_requirements": 52,
+  "verified_evidence": 0,
+  "evidence_verification_rate": 0.0,
+  "total_corrective_actions": 14
+}

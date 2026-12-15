@@ -1,0 +1,71 @@
+application:
+  name: "Enterprise Cybersecurity GRC Platform"
+  version: "1.0.0"
+  environment_label: "Educational GRC Simulation"
+  organization_config: "config/organization.yaml"
+  timezone: "Asia/Kolkata"
+  date_format: "%d %b %Y"
+
+theme:
+  primary_color: "#2F80ED"
+  background_color: "#0B1220"
+  secondary_background_color: "#151F32"
+  text_color: "#E6EDF7"
+  positive_color: "#2FB344"
+  warning_color: "#F2C94C"
+  high_color: "#F2994A"
+  critical_color: "#EB5757"
+  neutral_color: "#8A97AA"
+
+data:
+  refresh:
+    mode: "mtime"
+    cache_ttl_seconds: 300
+  maximum_export_rows: 50000
+  excluded_directories:
+    - ".git"
+    - ".venv"
+    - "__pycache__"
+    - "reports/generated"
+
+risk:
+  levels:
+    Low: [1, 4]
+    Medium: [5, 9]
+    High: [10, 16]
+    Critical: [17, 25]
+
+alerts:
+  upcoming_days: 30
+  contract_expiry_days: 90
+  overdue_priority: "High"
+
+reports:
+  output_directory: "reports/generated"
+  default_format: "pdf"
+  supported_formats: ["pdf", "xlsx", "csv", "json", "md"]
+
+logging:
+  level: "INFO"
+  directory: "logs"
+  max_bytes: 2097152
+  backup_count: 5
+
+modules:
+  - executive_overview
+  - governance
+  - asset_management
+  - risk_management
+  - iso27001_compliance
+  - nist_csf_compliance
+  - regulatory_compliance
+  - policy_management
+  - audit_management
+  - corrective_actions
+  - vendor_management
+  - incident_response
+  - evidence_management
+  - business_continuity
+  - disaster_recovery
+  - reporting_center
+  - data_quality

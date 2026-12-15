@@ -1,0 +1,66 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE settings
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+*.iml
+
+# Local operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment and sensitive configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.secret
+*.secrets
+*.key
+*.pem
+*.pfx
+*.p12
+credentials*.json
+secrets*.yaml
+secrets*.yml
+config/local.yaml
+config/local.yml
+
+# Local reports, evidence, and test output
+reporting/generated/
+reports/generated/
+logs/
+evidence/private/
+test-results/
+
+# Tool-specific temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~

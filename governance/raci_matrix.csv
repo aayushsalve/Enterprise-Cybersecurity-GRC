@@ -1,0 +1,26 @@
+Activity,CEO,Information Security Manager,IT Manager,SOC Analyst,HR Manager,Department Head,Employees,Vendor Manager
+Approve cybersecurity governance framework,A,R,C,I,C,C,I,I
+Approve cybersecurity risk appetite,A,R,C,I,I,C,I,I
+Maintain security risk register,I,A,C,C,I,C,I,I
+Conduct cybersecurity risk assessments,I,A,R,C,C,R,C,C
+Approve policies and major standards,A,R,C,I,C,C,I,I
+Maintain policy and exception register,I,A,C,I,C,C,I,I
+Operate identity and access management,I,C,A,R,C,I,I,I
+Approve workforce access need,I,C,C,I,R,A,R,I
+Perform periodic access recertification,I,C,A,C,C,R,I,I
+Manage joiner mover and leaver process,I,C,R,I,A,C,I,I
+Configure secure endpoint and cloud baselines,I,C,A,R,I,C,I,I
+Perform vulnerability scanning and remediation,I,C,A,R,I,C,I,I
+Monitor and triage security events,I,C,C,A,I,I,I,I
+Coordinate security incident response,I,A,R,R,I,C,C,I
+Approve crisis and external incident communications,A,R,C,I,I,C,I,I
+Coordinate workforce security awareness,I,C,I,I,A,R,R,I
+Perform supplier due diligence,I,C,C,I,I,C,I,A
+Approve onboarding of high-risk vendors,A,C,R,I,I,C,I,R
+Review supplier security performance,I,C,R,I,I,C,I,A
+Coordinate internal audit remediation,I,A,R,C,C,R,I,C
+Produce executive security reports,I,A,R,C,C,C,I,C
+Approve high or critical risk acceptance,A,R,C,I,I,C,I,C
+Review and approve business continuity priorities,A,C,R,I,I,R,I,I
+Review quarterly security performance,I,A,R,C,C,R,I,C
+Approve emergency access and termination,I,C,A,I,C,I,I,I

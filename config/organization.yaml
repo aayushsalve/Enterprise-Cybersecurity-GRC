@@ -1,0 +1,43 @@
+organization:
+  name: "XYZ Technologies Pvt. Ltd."
+  industry: "IT Services and Cloud Solutions"
+  location:
+    headquarters: "Mumbai, Maharashtra, India"
+  employee_count: 250
+  organization_type: "Fictional"
+  simulation_notice: "All organization details are simulated for educational and portfolio purposes."
+  project:
+    purpose: "Educational and cybersecurity GRC portfolio"
+    title: "Enterprise Cybersecurity GRC Assessment & Management Framework"
+    implementation_status: "Phase 11 - Dashboard implementation completed; Phase 12 awaiting approval"
+
+it_infrastructure:
+  operating_model: "Simulated hybrid cloud environment"
+  environment_notes:
+    - "Cloud-hosted business services"
+    - "Corporate endpoints and managed network services"
+    - "Centralized identity and access administration"
+  sensitive_data_handling: "Documentation-only simulated scenarios; no production data is stored"
+
+security:
+  function: "Simulated Cybersecurity and GRC team"
+  responsibility_notes:
+    - "Governance and policy coordination"
+    - "Risk and compliance assessment"
+    - "Security operations oversight"
+    - "Incident and continuity coordination"
+
+business_services:
+  - "Managed IT services"
+  - "Cloud consulting and integration"
+  - "Application support"
+  - "Infrastructure operations"
+
+data_categories:
+  - "Employee information"
+  - "Customer business information"
+  - "Contract and commercial information"
+  - "Security and audit records"
+  - "Cloud and infrastructure configuration metadata"
+
+disclaimer: "This is fictional organizational data. It must not be interpreted as evidence of a real entity, certification, or compliance."

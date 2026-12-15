@@ -1,0 +1,46 @@
+# Simulated NIST CSF 2.0 Gap Assessment
+
+| Metadata | Value |
+| --- | --- |
+| Document ID | XYZ-NIST-GAP-001 |
+| Version | 1.0 |
+| Owner | Information Security Manager |
+| Approval authority | CEO |
+| Classification | Internal - Simulated |
+| Review frequency | Quarterly during improvement and annually thereafter |
+
+> **Simulation notice:** The findings below are fictional, documentation-based planning observations. They are not audit results, certification statements, or evidence that a technical control operates.
+
+## Assessment Method
+
+The Current Profile compares Phase 1-5 documentation with 66 selected NIST CSF 2.0 outcomes. The Target Profile defines measurable future operation. A `Partially Implemented` outcome has relevant documentation but lacks verification; `Not Assessed` lacks enough operating evidence. No Current Profile outcome is treated as Implemented.
+
+## Posture Summary
+
+The portfolio has strongest documentation coverage in risk method, asset inventory, identity intent, data classification, backup requirements, and governance roles. Major evidence gaps remain in operating metrics, incident and recovery testing, supplier assurance, vulnerability performance, log coverage, policy enforcement, and privacy breach readiness.
+
+## Gap Findings
+
+| Gap ID | Function | Category / Subcategory | Current State | Target State | Gap Description | Related Risk | Business Impact | Priority | Recommended Action | Responsible Role | Target Date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GAP-NIST-001 | Govern | GV.OC-03 | Requirements are acknowledged in planning. | Current legal, regulatory, and contractual requirements are owned and reviewed. | No operating regulatory watch or obligation-owner decision record exists. | R-021; R-028 | Missed incident, privacy, or customer obligations. | Immediate | Approve quarterly legal watch and qualified requirement review. | Information Security Manager Role | 2027-03-31 |
+| GAP-NIST-002 | Govern | GV.RM-06 | A 5x5 risk method and register are documented. | Risk is calculated, reassessed, prioritized, and evidenced consistently. | Current scores use simulated assumptions without operating-control evidence. | R-001; R-029 | Incorrect residual-risk and investment decisions. | Immediate | Obtain owner confirmation and validate control assumptions quarterly. | Information Security Manager Role | 2027-02-28 |
+| GAP-NIST-003 | Govern | GV.SC-05 / GV.SC-07 | Supplier roles and risks are documented. | Contract, due diligence, monitoring, and exit controls operate for critical suppliers. | Supplier evidence and reassessment cadence are not available. | R-014; R-028 | Cloud or support-provider compromise and outage. | High | Tier critical suppliers and collect assurance and contract evidence. | Vendor Manager Role | 2027-05-31 |
+| GAP-NIST-004 | Govern | GV.OV-03 | KPIs are described. | Risk performance is measured, analyzed, reported, and adjusted. | No actual KPI series or approved trend records exist. | R-018; R-020 | Leadership may not detect deteriorating controls. | High | Implement controlled quarterly KPI collection and action tracking. | Information Security Manager Role | 2027-04-30 |
+| GAP-NIST-005 | Identify | ID.AM-01 / ID.AM-02 | Forty asset records are documented. | Discovered hardware and software inventories reconcile to authoritative sources. | Static portfolio inventory has not been reconciled with live cloud, endpoint, or network discovery. | R-029; R-027 | Unmanaged assets can remain unprotected. | Immediate | Automate quarterly reconciliation and assign discrepancy owners. | IT Manager Role | 2027-03-31 |
+| GAP-NIST-006 | Identify | ID.AM-04 / ID.AM-07 | Supplier services and information categories are described. | Complete supplier-service and data inventories include owners and metadata. | Service inventory lacks verified processing, location, and retention detail. | R-014; R-021 | Unknown dependency and privacy exposure. | High | Link suppliers and personal-data processing to assets and owners. | Vendor Manager Role | 2027-05-31 |
+| GAP-NIST-007 | Protect | PR.AA-01 / PR.AA-05 | Identity and access requirements are documented. | Authentication and entitlements are approved, enforced, reviewed, and evidenced. | No current entitlement review, privileged-session evidence, or MFA coverage result. | R-002; R-003; R-004 | Account takeover and unauthorized data access. | Immediate | Complete access reviews and implement phishing-resistant high-risk authentication. | IT Manager Role | 2027-02-28 |
+| GAP-NIST-008 | Protect | PR.AT-01 / PR.AT-02 | Awareness responsibility and platform assets exist. | General and specialist training is delivered and measured. | Completion, specialist competence, and behavior results are uncollected. | R-002; R-016; R-023 | Users and specialist roles may repeat risky behavior. | High | Launch role-based awareness and phishing exercises with escalation. | HR Manager Role | 2027-03-31 |
+| GAP-NIST-009 | Protect | PR.DS-01 / PR.DS-02 | Data classification and encryption requirements exist. | Data at rest and in transit is protected according to verified classification. | Operating scope, cryptography coverage, and exception evidence are not tested. | R-003; R-006; R-012 | Customer, employee, or commercial disclosure. | Immediate | Validate encryption coverage and transfer controls for Restricted data. | IT Manager Role | 2027-03-15 |
+| GAP-NIST-010 | Protect | PR.PS-01 / PR.PS-02 | Configuration and lifecycle requirements are documented. | Baselines and supported software are enforced, measured, and remediated. | Cloud drift, unsupported software, and patch timeliness are Not Assessed. | R-005; R-009; R-027 | Exploitable vulnerabilities and unauthorized configuration. | Immediate | Enforce cloud policies and risk-based patch/unsupported-software service levels. | IT Manager Role | 2027-03-31 |
+| GAP-NIST-011 | Protect | PR.DS-11 / PR.IR-03 | Backup assets and treatment needs are defined. | Critical backup integrity, restoration, and resilience are tested. | No actual restore or business-continuity exercise evidence exists. | R-001; R-010; R-011; R-020 | Prolonged outage and failed ransomware recovery. | Immediate | Perform isolated restoration and dependency exercises for Critical services. | IT Manager Role | 2027-03-31 |
+| GAP-NIST-012 | Detect | DE.CM-01 / DE.CM-09 | SIEM and monitoring assets are identified. | Critical networks, endpoints, cloud, and supplier services are continuously covered. | Source completeness, health, latency, and retention are unverified. | R-018; R-019; R-032 | Delayed detection and incomplete investigation. | Immediate | Define log catalog, 95% source-health target, gap alerts, and review records. | SOC Analyst Role | 2027-03-31 |
+| GAP-NIST-013 | Detect | DE.AE-02 / DE.AE-08 | Escalation roles exist. | Adverse events are correlated, triaged, impact-scored, and declared against criteria. | No approved incident criteria, triage workflow, or declaration record is available. | R-018; R-021; R-032 | Missed notification and inconsistent prioritization. | Immediate | Approve severity criteria and exercise regulatory incident decisions. | Information Security Manager Role | 2027-03-15 |
+| GAP-NIST-014 | Respond | RS.MA-01 / RS.CO-02 | Roles provide broad escalation direction. | Incident plans coordinate internal/external action and required notifications. | No complete operational incident or communication plan and exercise record exists. | R-001; R-014; R-021 | Uncontrolled containment, late CERT-In/DPDP action, customer harm. | Immediate | Create interim response, authority, evidence, and communications playbooks. | Information Security Manager Role | 2027-04-15 |
+| GAP-NIST-015 | Respond | RS.AN-06 / RS.AN-03 | Evidence preservation is a future activity. | Investigation actions, integrity, provenance, cause, and lessons are recorded. | No case evidence, custody, or root-cause template is operated. | R-032 | Weak decisions and unusable investigation evidence. | High | Define investigation records and exercise custody and chronology. | SOC Analyst Role | 2027-04-30 |
+| GAP-NIST-016 | Recover | RC.RP-03 / RC.RP-05 | Backup and restoration requirements are recorded. | Backup integrity and restored services are verified before normal operation. | Recovery integrity and acceptance decisions are not evidenced. | R-010; R-012 | Reinfection, corrupt recovery, or incomplete service restoration. | High | Add restoration integrity checks and owner service-acceptance gates. | IT Manager Role | 2027-05-31 |
+| GAP-NIST-017 | Recover | RC.CO-03 / RC.CO-04 | Executive communication roles are broad. | Recovery progress and public updates use approved, truthful, timed messages. | No recovery communication template or authority exercise exists. | R-013; R-020 | Inconsistent customer and stakeholder updates. | Medium | Prepare approved recovery update and public-message process. | Customer Delivery Department Head Role | 2027-06-30 |
+
+## Profile Decision
+
+The simulated Current Profile is risk-oriented but evidence-poor. The initial target should be a repeatable, risk-informed posture focused on P1 identity, cloud, vulnerability, privacy, monitoring, incident, and recovery outcomes—not a claim of full CSF maturity.

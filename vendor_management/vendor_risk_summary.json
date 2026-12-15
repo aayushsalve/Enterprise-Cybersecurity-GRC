@@ -1,0 +1,124 @@
+{
+  "generated_as_of": "2026-12-15",
+  "total_vendors": 24,
+  "active_vendors": 23,
+  "vendors_by_tier": {
+    "Tier 1": 10,
+    "Tier 2": 8,
+    "Tier 3": 5,
+    "Tier 4": 1
+  },
+  "vendors_by_category": {
+    "Backup service provider": 1,
+    "Business service provider": 1,
+    "Cloud service provider": 1,
+    "Cloud test hosting provider": 1,
+    "Cybersecurity testing provider": 1,
+    "Data centre provider": 1,
+    "Data security service": 1,
+    "Email service provider": 1,
+    "HR management platform": 1,
+    "IT hardware supplier": 1,
+    "IT support contractor": 1,
+    "Internet service provider": 1,
+    "Managed IT service": 1,
+    "Managed security service provider": 1,
+    "Office technology supplier": 1,
+    "Payment service provider": 1,
+    "Payroll service provider": 1,
+    "Physical security provider": 1,
+    "Professional service provider": 1,
+    "SaaS provider": 4,
+    "Software development partner": 1
+  },
+  "total_vendor_risks": 48,
+  "risk_distribution": {
+    "Critical": 18,
+    "High": 22,
+    "Medium": 8
+  },
+  "high_risk_vendors": [
+    "VND-001",
+    "VND-002",
+    "VND-003",
+    "VND-004",
+    "VND-005",
+    "VND-006",
+    "VND-007",
+    "VND-008",
+    "VND-009",
+    "VND-010",
+    "VND-011",
+    "VND-012",
+    "VND-013",
+    "VND-014",
+    "VND-015",
+    "VND-017",
+    "VND-018",
+    "VND-019",
+    "VND-020",
+    "VND-021",
+    "VND-022",
+    "VND-023",
+    "VND-024"
+  ],
+  "critical_risk_vendors": [
+    "VND-001",
+    "VND-002",
+    "VND-003",
+    "VND-004",
+    "VND-005",
+    "VND-008",
+    "VND-009",
+    "VND-010",
+    "VND-017",
+    "VND-023"
+  ],
+  "questionnaire": {
+    "VND-001": {
+      "score": 72.22,
+      "coverage_percentage": 80.0,
+      "assessed": 80,
+      "unassessed": 20,
+      "applicable": 100
+    },
+    "VND-002": {
+      "score": 66.67,
+      "coverage_percentage": 80.0,
+      "assessed": 80,
+      "unassessed": 20,
+      "applicable": 100
+    },
+    "VND-008": {
+      "score": 43.75,
+      "coverage_percentage": 80.0,
+      "assessed": 80,
+      "unassessed": 20,
+      "applicable": 100
+    },
+    "VND-014": {
+      "score": 31.25,
+      "coverage_percentage": 80.0,
+      "assessed": 80,
+      "unassessed": 20,
+      "applicable": 100
+    },
+    "VND-020": {
+      "score": 85.71,
+      "coverage_percentage": 75.0,
+      "assessed": 60,
+      "unassessed": 20,
+      "applicable": 80
+    }
+  },
+  "evidence_verification_rate": 0.0,
+  "overdue_assessments": [
+    "VND-014"
+  ],
+  "expired_contracts": [],
+  "expiring_evidence": [],
+  "sla_breaches": [],
+  "overdue_corrective_actions": [],
+  "total_corrective_actions": 22,
+  "fourth_party_dependencies": 19
+}

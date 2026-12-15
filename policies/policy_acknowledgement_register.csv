@@ -1,0 +1,6 @@
+Acknowledgement ID,Policy ID,Employee Reference,Department,Policy Version,Acknowledgement Date,Acknowledgement Status,Verification Method
+ACK-TEMPLATE-001,XYZ-POL-005,SIM-EMP-0001,IT Operations,0.1,,Not Initiated - Simulated Template,Template only; no employee acknowledgement exists
+ACK-TEMPLATE-002,XYZ-POL-005,SIM-EMP-0002,Customer Delivery,0.1,,Not Initiated - Simulated Template,Template only; no employee acknowledgement exists
+ACK-TEMPLATE-003,XYZ-POL-005,SIM-EMP-0003,Human Resources,0.1,,Not Initiated - Simulated Template,Template only; no employee acknowledgement exists
+ACK-TEMPLATE-004,XYZ-POL-005,SIM-EMP-0004,Finance,0.1,,Not Initiated - Simulated Template,Template only; no employee acknowledgement exists
+ACK-TEMPLATE-005,XYZ-POL-005,SIM-EMP-0005,Executive Management,0.1,,Not Initiated - Simulated Template,Template only; no employee acknowledgement exists
