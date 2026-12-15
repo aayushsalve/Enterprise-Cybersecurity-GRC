@@ -30,7 +30,7 @@ I executed local data validators, Ruff, 184 tests, report generation, all 17 App
 
 ### 7. What was not executed?
 
-No live cybersecurity response, real audit, evidence acquisition, regulatory submission, external production scan, GitHub Actions run or vendor assessment.
+No live cybersecurity response, real audit, evidence acquisition, regulatory submission, external production scan or vendor assessment. GitHub CI and security workflows were executed remotely.
 
 ## Section 2 — Governance
 
@@ -338,7 +338,7 @@ Local source files, calculations, cross-references, page rendering, report gener
 
 ### 79. What is not tested?
 
-Real network infrastructure, production vendor controls, live forensics, legal decisions, remote CI and enterprise-scale load.
+Real network infrastructure, production vendor controls, live forensics, legal decisions and enterprise-scale load. GitHub remote CI has been executed and passed.
 
 ### 80. How would production extend it?
 
@@ -350,4 +350,4 @@ It accelerated code/document generation and iteration; I still validated results
 
 ### 82. What is the release recommendation?
 
-1.0.0-rc.1, because local quality is strong but remote CI/Git publication and production controls are not verified.
+1.0.0-rc.1, because local and remote CI quality is strong but production controls and formal human accessibility review are not verified.

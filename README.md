@@ -135,7 +135,7 @@ The latest local validation evidence records:
 - Bandit: no High/Medium issues; low fixed-command subprocess patterns documented.
 - Test coverage: 57% across dashboard/scripts; the 80% production-oriented target remains outstanding.
 
-GitHub Actions has not been executed remotely in this environment.
+GitHub Actions executes on the published repository. The CI and security workflows passed after the initial `main` branch publication.
 
 ## Security and Limitations
 
@@ -150,9 +150,9 @@ See:
 
 ## GitHub Publishing
 
-This environment does not have a Git executable or verified `.git` metadata, so repository status, remote and branch could not be inspected and no publishing action was performed.
+The project is published at [aayushsalve/Enterprise-Cybersecurity-GRC](https://github.com/aayushsalve/Enterprise-Cybersecurity-GRC). The local repository tracks `origin/main`, and both CI and security workflows execute remotely.
 
-When Git is available, first inspect:
+Inspect synchronization with:
 
 ```powershell
 git status
@@ -174,7 +174,7 @@ git remote add origin <YOUR_GITHUB_REPOSITORY_URL>
 git push -u origin main
 ```
 
-Recommended repository name: `enterprise-cybersecurity-grc-framework`
+Published repository name: `Enterprise-Cybersecurity-GRC`
 
 Recommended description:
 
@@ -182,7 +182,7 @@ Recommended description:
 
 Suggested topics: `cybersecurity`, `grc`, `risk-management`, `iso27001`, `nist-csf`, `compliance`, `internal-audit`, `vendor-risk-management`, `incident-response`, `digital-forensics`, `business-continuity`, `disaster-recovery`, `python`, `streamlit`, `security-automation`.
 
-Do not force-push, change visibility, create releases or publish before review and explicit authorization.
+Do not force-push, change visibility, create releases or publish additional changes without review and authorization.
 
 ## Portfolio and Handover
 

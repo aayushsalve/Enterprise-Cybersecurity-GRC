@@ -61,10 +61,14 @@ def main() -> int:
             if (ROOT / relative).is_file()
         ],
         "excluded": sorted(EXCLUDED_PARTS),
+        "repository": {
+            "url": "https://github.com/aayushsalve/Enterprise-Cybersecurity-GRC",
+            "default_branch": "main",
+            "remote_validation": "Published; CI and security workflows passed.",
+        },
         "known_limitations": [
             "Local educational simulation; not a production multi-user GRC platform.",
-            "No remote GitHub Actions result is available in this environment.",
-            "Git and remote publishing could not be executed because Git is unavailable locally.",
+            "Passing remote portfolio CI does not verify production authentication, hosting, or operations.",
             "Generated reports and logs are excluded from the manifest.",
         ],
     }

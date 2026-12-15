@@ -19,4 +19,4 @@
 
 ### Notes
 
-This release remains a candidate because GitHub Actions has not executed remotely and production authentication, multi-user authorization, database persistence and secure hosting are intentionally out of scope.
+The repository is public and both CI and security workflows pass remotely. This release remains a candidate because production authentication, multi-user authorization, database persistence and secure hosting are intentionally out of scope.

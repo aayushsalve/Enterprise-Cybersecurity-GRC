@@ -27,7 +27,7 @@ Bandit identified low fixed-command subprocess patterns, manually reviewed. No c
 
 ## Known Issues
 
-See `quality_assurance/known_issues_register.csv` and `docs/PROJECT_LIMITATIONS.md`. In particular, Git/remote state and GitHub Actions were unavailable locally, and production auth/RBAC is out of scope.
+See `quality_assurance/known_issues_register.csv` and `docs/PROJECT_LIMITATIONS.md`. Git publication and remote CI are complete and passing; production auth/RBAC remains out of scope.
 
 ## Recommendation
 

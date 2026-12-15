@@ -4,8 +4,7 @@
 - Draft, Not Assessed, Not Collected, Not Conducted and self-reported states are not positive assurance.
 - No live control test, real audit, forensic acquisition, vendor assurance, regulatory submission or production response is performed.
 - The dashboard is local and unauthenticated; it is not a production GRC system.
-- Git executable/remote repository state was unavailable in this environment.
-- GitHub Actions has not executed remotely.
+- Git repository and remote CI are available for portfolio publication; production deployment controls are not.
 - Human visual/accessibility and cross-browser review is incomplete.
 - Coverage is 57% across dashboard/scripts against a proposed 80% target.
 - Dependency audit is point-in-time.

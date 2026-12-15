@@ -84,7 +84,7 @@ This roadmap defines the planned, gated progression of the documentation-based G
 
 **Objective:** Validate traceability, cross-references, terminology, simulated evidence markings, test results, and portfolio presentation; record known limitations.
 
-**Completed outcomes:** All local validators, 184 tests, 17-page AppTest rendering, live HTTP smoke test, report generation, Bandit, pip-audit, detect-secrets, performance benchmarks, QA registers, release automation, portfolio materials and final documentation. Git/remote state and GitHub Actions remain unavailable for local verification.
+**Completed outcomes:** All local validators, 184 tests, 17-page AppTest rendering, live HTTP smoke test, report generation, Bandit, pip-audit, detect-secrets, performance benchmarks, QA registers, release automation, portfolio materials and final documentation. The repository is published publicly with a tracked `main` branch, and CI/security GitHub Actions passed remotely.
 
 ## Future Enhancement Roadmap
 

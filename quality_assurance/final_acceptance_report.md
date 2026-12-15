@@ -51,20 +51,18 @@ Key deliverables include:
 | Dashboard and reports | Pass |
 | Automated tests | Pass |
 | Blocking security findings | None confirmed |
-| GitHub publishing | Not executed; Git unavailable |
-| Remote GitHub Actions | Not executed |
+| GitHub publishing | Pass — public repository synchronized |
+| Remote GitHub Actions | Pass — CI and security workflows completed successfully |
 | Production security | Not implemented by design |
 | Portfolio readiness | Ready for review |
 
 ## Non-Blocking Limitations
 
-1. Git executable and repository metadata are unavailable, so no Git status, remote, branch, commit or push was performed.
-2. GitHub Actions is configured but no remote run exists.
-3. Production authentication, RBAC, encrypted persistence, TLS and secure hosting are future requirements.
-4. Formal human accessibility/cross-browser review and actual screenshots remain outstanding.
-5. Coverage is below the proposed 80% target.
-6. Low Bandit subprocess warnings remain in fixed local automation commands and are accepted/monitored.
+1. Production authentication, RBAC, encrypted persistence, TLS and secure hosting are future requirements.
+2. Formal human accessibility/cross-browser review remains outstanding; actual screenshots are available.
+3. Coverage is below the proposed 80% target.
+4. Low Bandit subprocess warnings remain in fixed local automation commands and are accepted/monitored.
 
 ## Recommendation
 
-Use **1.0.0-rc.1** for portfolio and local demonstration. Do not call this a stable production release or claim ISO certification, legal compliance, real audit, vendor assurance, operational evidence or remote CI success.
+Use **1.0.0-rc.1** for portfolio and local demonstration. Do not call this a stable production release or claim ISO certification, legal compliance, real audit, vendor assurance or production security.

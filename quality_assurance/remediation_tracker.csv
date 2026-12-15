@@ -1,6 +1,6 @@
 Remediation_ID,Issue_ID,Corrective_Action,Affected_File,Priority,Remediation_Status,Verification_Method,Retest_Result,Remarks
-REM-001,ISS-001,Install/configure Git and inspect before publishing; do not guess remote state.,GitHub/Git,Medium,Open - Deferred,Manual review or rerun after change,Not Retested,Publishing commands are documented but not executed.
-REM-002,ISS-002,Run workflows after pushing under user authorization.,GitHub Actions,Low,Open - Deferred,Manual review or rerun after change,Not Retested,Do not claim remote CI passed.
+REM-001,ISS-001,Install/configure Git and inspect repository publication state.,GitHub/Git,Medium,Closed,git status; git remote -v; branch synchronization,Passed,Public repository published and local main tracks origin/main.
+REM-002,ISS-002,Run workflows after authorized publication.,GitHub Actions,Low,Closed,GitHub Actions run results for CI and security workflows,Passed,Remote CI and security workflows completed successfully.
 REM-003,ISS-003,"Implement production identity, RBAC, database, TLS and secure hosting in future versions.",Dashboard,Medium,Open - Deferred,Manual review or rerun after change,Not Retested,Explicitly documented as a release-candidate limitation.
 REM-004,ISS-004,Add human review and browser matrix before broader presentation.,Dashboard,Low,Open - Deferred,Manual review or rerun after change,Not Retested,Current live dashboard and all pages passed AppTest/browser smoke checks.
 REM-005,ISS-005,Refactor to direct imports where practical and retain no-shell fixed commands.,Local scripts,Low,Accepted with Monitoring,Manual review or rerun after change,Not Retested,Low-severity findings recorded.

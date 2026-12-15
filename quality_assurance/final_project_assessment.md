@@ -9,7 +9,7 @@
 
 ## Summary
 
-All 12 phases have implementation artifacts, working data relationships, automated validation, and portfolio documentation. Phase 12 recommends a **release candidate**, not a stable production release, because remote GitHub Actions has not run, no Git repository metadata is available locally, production authentication is intentionally absent, and core dashboard/script coverage is 57% against a proposed 80% target.
+All 12 phases have implementation artifacts, working data relationships, automated validation, and portfolio documentation. Phase 12 recommends a **release candidate**, not a stable production release, because production authentication is intentionally absent and core dashboard/script coverage is 57% against a proposed 80% target. Git publication and remote CI/security workflows are complete and passing.
 
 ## Phase Assessment
 

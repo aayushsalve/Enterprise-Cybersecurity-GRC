@@ -19,7 +19,7 @@ No cloud deployment was executed.
 
 ## GitHub Publishing Preconditions
 
-Inspect `git status`, `git remote -v` and `git branch` before staging. For this assessment, Git was unavailable, so no branch, remote or commit state was verified. See the exact new/existing repository commands in `README.md`. Do not force-push or publish without authorization.
+Inspect `git status`, `git remote -v` and `git branch` before staging. The assessed repository is published at `https://github.com/aayushsalve/Enterprise-Cybersecurity-GRC`, with local `main` tracking `origin/main`. See the repository commands in `README.md`. Do not force-push or publish without authorization.
 
 ## Option 3 — Container
 

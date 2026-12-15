@@ -24,5 +24,5 @@ The framework uses ISO/IEC 27001:2022, NIST CSF 2.0, CIS Controls, NIST supply-c
 
 ## Limitations
 
-The project is an educational simulation. It does not prove real control operation, certification, legal compliance, vendor assurance, audit completion or production security. Remote CI and Git publication have not been performed.
+The project is an educational simulation. It does not prove real control operation, certification, legal compliance, vendor assurance, audit completion or production security. The portfolio repository is published and its CI/security workflows pass remotely.
 

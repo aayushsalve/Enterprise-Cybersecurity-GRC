@@ -46,11 +46,11 @@ flowchart LR
 
 ## 8. Limitations
 
-No remote GitHub Actions run, Git history inspection, production authentication/RBAC, database, TLS, encrypted persistence or secure hosted deployment. Visual testing is live/browser smoke plus AppTest, not a formal accessibility/cross-browser assessment.
+Git history and remote publication were verified at `https://github.com/aayushsalve/Enterprise-Cybersecurity-GRC`; CI and security GitHub Actions both passed. Production authentication/RBAC, database, TLS, encrypted persistence and secure hosted deployment remain out of scope. Visual testing is live/browser smoke plus AppTest, not a formal accessibility/cross-browser assessment.
 
 ## 9. Conclusion and Recommendations
 
-The project is recommended as **Release Candidate 1.0.0-rc.1** for portfolio publication, subject to reviewing Git state and running GitHub workflows after authorized publication. Stable-release status should wait for remote CI, user review, visual/accessibility review and production-security architecture if public deployment is intended.
+The project is recommended as **Release Candidate 1.0.0-rc.1** and is published for portfolio review with passing remote CI and security workflows. Stable-release status should wait for user review, visual/accessibility review and production-security architecture if public deployment is intended.
 
 ## References
 
