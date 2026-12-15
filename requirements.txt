@@ -1,5 +1,5 @@
 # YAML configuration parsing
-PyYAML>=6.0,<7.0
+PyYAML>=6.0.4,<7.0
 
 # Dashboard, analytics, and reporting
 streamlit>=1.41,<2.0
