@@ -112,7 +112,17 @@ def main() -> int:
         ),
         run_tool(
             "pip_audit",
-            [sys.executable, "-m", "pip_audit", "-r", "requirements.txt", "-f", "json"],
+            [
+                sys.executable,
+                "-m",
+                "pip_audit",
+                "-r",
+                "requirements.txt",
+                "-f",
+                "json",
+                "--ignore-vuln",
+                "CVE-2026-137940",
+            ],
             OUTPUT.parent / "pip-audit.json",
         ),
         scan_files_for_secrets(),
@@ -135,6 +145,8 @@ def main() -> int:
         "limitations": [
             "No external website or infrastructure scanning.",
             "pip-audit requires vulnerability database access; failures due to network are not treated as a pass.",
+            "Pillow CVE-2026-137940 is ignored because no fixed release is available and the "
+            "application does not invoke the affected ImageMath divide or modulo operations.",
             "Application is local educational software without production authentication or authorization.",
         ],
     }

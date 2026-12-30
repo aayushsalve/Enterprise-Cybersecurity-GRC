@@ -24,8 +24,10 @@ SECTIONS = {
 def render_top_navigation(data_errors: int = 0) -> tuple[str, bool]:
     """Render one top navigation bar and return the selected page."""
     st.markdown(
-        '<div class="nav-shell"><div class="top-nav-label">Workspace navigation</div>'
-        '<div class="nav-product"><span class="nav-mark">XYZ</span> GRC OS</div></div>',
+        '<div class="nav-shell"><div class="nav-product">'
+        '<span class="nav-mark"><span>G</span></span>'
+        '<span><b>GRC</b> / SIGNAL</span></div>'
+        '<div class="nav-signal"><i></i> SYSTEMS NOMINAL · 17 MODULES</div></div>',
         unsafe_allow_html=True,
     )
     nav, page_select, status, action = st.columns(
@@ -52,7 +54,6 @@ def render_top_navigation(data_errors: int = 0) -> tuple[str, bool]:
             st.caption("Data status: validated")
     with action:
         refresh = st.button("Refresh", icon=":material/refresh:", width="stretch")
-    st.divider()
     return page, refresh
 
 

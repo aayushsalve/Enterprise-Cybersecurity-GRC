@@ -19,12 +19,14 @@ def render(records: dict, issues: list) -> None:
     vendor = metrics["vendors"]
     incident = metrics["incidents"]
     st.markdown(
-        '<div class="hero-strip"><div class="hero-copy">'
-        '<span class="hero-kicker">Executive command center</span>'
-        "<strong>See exposure. Prioritize action. Preserve context.</strong>"
-        "<span>Unified posture across governance, risk, compliance, assurance, vendors, incidents and resilience.</span>"
+        '<div class="hero-strip"><div class="hero-orb"><span></span></div>'
+        '<div class="hero-copy"><span class="hero-kicker">Decision intelligence / live simulation</span>'
+        "<strong>Cyber risk, <em>in focus.</em></strong>"
+        "<span>Prioritize the signals that matter across risk, assurance, vendors, incidents and resilience.</span>"
+        '<div class="hero-rail"><span>40 ASSETS</span><i></i>'
+        "<span>32 RISKS</span><i></i><span>24 VENDORS</span><i></i><span>25 INCIDENTS</span></div>"
         '</div><div class="hero-chips">'
-        "<span>LIVE PROJECT DATA</span><span>SIMULATED ENVIRONMENT</span><span>NO ASSURANCE CLAIMS</span>"
+        "<span><b>●</b> PROJECT DATA LIVE</span><span>SIMULATED</span><span>NO ASSURANCE CLAIMS</span>"
         "</div></div>",
         unsafe_allow_html=True,
     )
