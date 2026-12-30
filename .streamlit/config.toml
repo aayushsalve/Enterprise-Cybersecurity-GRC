@@ -6,10 +6,10 @@ runOnSave = false
 
 [theme]
 base = "dark"
-primaryColor = "#A855F7"
-backgroundColor = "#090510"
-secondaryBackgroundColor = "#1B112D"
-textColor = "#F4EFFC"
+primaryColor = "#2F80ED"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#151F32"
+textColor = "#E6EDF7"
 font = "sans serif"
 
 [browser]

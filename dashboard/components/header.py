@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 from datetime import datetime
-from html import escape
 
 import streamlit as st
 
@@ -14,27 +13,27 @@ from dashboard.utils.date_utils import reporting_period
 def render_header(page: str, refreshed_at: datetime | None = None) -> None:
     config = load_config()
     org = organization_config().get("organization", {})
-    page_label = escape(page)
-    organization = escape(org.get("name", "XYZ Technologies Pvt. Ltd."))
-    environment = escape(config["application"]["environment_label"])
-    updated = (refreshed_at or datetime.now()).strftime("%H:%M:%S")
-    st.title(page)
-    st.markdown(
-        '<section class="command-header">'
-        '<div class="command-heading">'
-        f'<div class="eyebrow"><span class="live-dot"></span>{environment}</div>'
-        f'<div class="command-title">{page_label}</div>'
-        f'<div class="command-subtitle">{organization} · '
-        "Unified cyber governance intelligence</div>"
-        "</div>"
-        '<div class="command-telemetry">'
-        '<div class="telemetry-item"><span>WINDOW</span>'
-        f"<strong>{reporting_period()}</strong></div>"
-        '<div class="telemetry-item"><span>PLATFORM</span>'
-        f"<strong>v{config['application']['version']}</strong></div>"
-        '<div class="telemetry-item telemetry-live"><span>SYNC</span>'
-        f"<strong>{updated} IST</strong></div>"
-        "</div>"
-        "</section>",
-        unsafe_allow_html=True,
-    )
+    title, brand, period, meta = st.columns([2.2, 2.2, 1.1, 1.5], vertical_alignment="center")
+    with title:
+        st.markdown(
+            f'<div class="eyebrow"><span class="live-dot"></span>{config["application"]["environment_label"]}</div>',
+            unsafe_allow_html=True,
+        )
+        st.title(page)
+    with brand:
+        st.markdown(
+            f'<div class="brand-name">{org.get("name", "XYZ Technologies Pvt. Ltd.")}</div>'
+            f'<div class="brand-subtitle">{config["application"]["name"]}</div>',
+            unsafe_allow_html=True,
+        )
+    with period:
+        st.caption("Reporting period")
+        st.markdown(f"**{reporting_period()}**")
+    with meta:
+        st.caption("Platform")
+        st.markdown(
+            f"**v{config['application']['version']}** · {config['application']['timezone']}  "
+            f"<span class='refresh-time'>Updated {(refreshed_at or datetime.now()).strftime('%H:%M:%S')}</span>",
+            unsafe_allow_html=True,
+        )
+    st.divider()

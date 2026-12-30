@@ -27,12 +27,7 @@ def bar_distribution(
     counts = frame[column].fillna("Unknown").replace("", "Unknown").value_counts().reset_index()
     counts.columns = [column, "Count"]
     figure = px.bar(counts, x=column, y="Count", color=column, color_discrete_map=COLORS)
-    figure.update_traces(
-        marker_line_width=0,
-        marker_opacity=0.94,
-        marker_cornerradius=8,
-        hovertemplate="<b>%{x}</b><br>Records: %{y}<extra></extra>",
-    )
+    figure.update_traces(marker_line_width=0, marker_opacity=0.92)
     figure.update_layout(
         template="plotly_dark",
         height=height,
@@ -41,10 +36,10 @@ def bar_distribution(
         margin={"l": 10, "r": 10, "t": 44, "b": 10},
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
-        font={"color": "#D9CEE8", "family": "Inter, sans-serif", "size": 11},
+        font={"color": "#C9D4E3", "size": 11},
         showlegend=False,
         xaxis={"gridcolor": "rgba(255,255,255,0)", "showgrid": False},
-        yaxis={"gridcolor": "rgba(192,132,252,0.09)", "zeroline": False},
+        yaxis={"gridcolor": "rgba(150,170,205,0.12)", "zeroline": False},
     )
     st.plotly_chart(figure, width="stretch")
 
@@ -65,11 +60,10 @@ def line_trend(frame: pd.DataFrame, date_column: str, title: str, height: int = 
     counts.columns = ["Month", "Count"]
     figure = px.line(counts, x="Month", y="Count", markers=True)
     figure.update_traces(
-        line_color="#A855F7",
+        line_color="#6F8CFF",
         line_width=3,
         fill="tozeroy",
-        fillcolor="rgba(168,85,247,0.16)",
-        hovertemplate="<b>%{x}</b><br>Incidents: %{y}<extra></extra>",
+        fillcolor="rgba(111,140,255,0.12)",
     )
     figure.update_layout(
         template="plotly_dark",
@@ -78,8 +72,8 @@ def line_trend(frame: pd.DataFrame, date_column: str, title: str, height: int = 
         margin={"l": 10, "r": 10, "t": 44, "b": 10},
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
-        font={"color": "#D9CEE8", "family": "Inter, sans-serif", "size": 11},
+        font={"color": "#C9D4E3", "size": 11},
         xaxis={"gridcolor": "rgba(255,255,255,0)", "showgrid": False},
-        yaxis={"gridcolor": "rgba(192,132,252,0.09)", "zeroline": False},
+        yaxis={"gridcolor": "rgba(150,170,205,0.12)", "zeroline": False},
     )
     st.plotly_chart(figure, width="stretch")
